@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="DataMOdel" id="53CC0EBD-66C1-B00B-7809-EF92D5BF8DCB" version="3.5">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 09:29:38 UTC</createdTime>
+<ownerDesignName>DataMOdel</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>53CC0EBD-66C1-B00B-7809-EF92D5BF8DCB</designId>
+</OSDM_Design>
