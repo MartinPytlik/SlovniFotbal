@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6CAA4AF4-144E-57D3-C1C4-7D52E6E50058" name="Kategorie">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>C4DC3DC6-201D-36D8-F293-22BD25B580F2</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="kategorie_id" id="521E0DDA-1C56-8151-808A-865ADB3F63DF">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>152C53FC-1E49-866D-26AB-0D2E3CEFCA50</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nazev" id="046DC2AA-0027-A8E9-5DA9-C66EE262C185">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>93DE2710-7CA7-C54D-966D-86B667F0F46C</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="popis" id="6C7CD390-FB6F-FAD5-15C4-F0B09683ECCF">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>6AC3C85F-35AF-1D05-099A-C8CA09B5A959</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9286F0C3-C453-2DD8-DDAB-00C06DAF1B28" name="Kategorie_PK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>D9A3935B-F0E9-8BAB-3EFE-6D007739AB31</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="521E0DDA-1C56-8151-808A-865ADB3F63DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

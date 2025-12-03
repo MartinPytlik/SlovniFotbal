@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7975C823-5BE9-36B1-62FE-C7BE91F664E9" containerWithKeyObject="3944665E-AFC7-DA4E-FD6D-835E4596045B" localFKIndex="E26C8530-D5E0-E4E1-A39C-6B8900B9E13D" name="adresa_Zakaznik_FK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>2E29CD5B-A95D-88DD-F6BE-5A861571833F</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<referredTableLongName>Zakaznik</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>29804CBE-8DCE-1FED-417D-07E864EE2B0A</referredTableID>
+<keyObject>3AD6CF8F-144A-D77F-9BE6-01A75FFAD153</keyObject>
+<referredKeyID>3AD6CF8F-144A-D77F-9BE6-01A75FFAD153</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>zakaznik_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

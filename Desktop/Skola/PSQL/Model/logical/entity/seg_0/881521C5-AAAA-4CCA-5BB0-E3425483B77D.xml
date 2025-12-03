@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="881521C5-AAAA-4CCA-5BB0-E3425483B77D" name="Platba">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:13:07 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="platba_id" id="AB23621D-0F9B-EE54-470B-7A533AB6891D">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:13:17 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="objednavka_id" id="157D8882-5C08-0350-AD1A-759D59927516">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:13:28 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="castka" id="C8EBB5FE-DDB1-CD83-B572-17471362FF70">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:13:43 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metoda_platby" id="E8D57152-55EA-C360-60A8-F1BAD288F72B">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:14:01 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="datum_platby" id="BB736120-DE9B-F23C-D6F0-4610B37DAEFA">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:14:21 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="stav_platby" id="61572ED2-60EE-2E2C-24AE-68B66AB489CE">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:14:37 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F6F76325-D54B-84A8-9594-ECC518989D5D" name="Key_1">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:14:52 UTC</createdTime>
+<ownerDesignName>Model</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>AB23621D-0F9B-EE54-470B-7A533AB6891D</newElementsIDs>
+<usedAttributes>
+<attributeRef>AB23621D-0F9B-EE54-470B-7A533AB6891D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

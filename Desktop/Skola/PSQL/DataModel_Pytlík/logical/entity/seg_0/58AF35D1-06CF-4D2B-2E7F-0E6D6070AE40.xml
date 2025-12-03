@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="58AF35D1-06CF-4D2B-2E7F-0E6D6070AE40" name="Sklad">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:15:04 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="sklad_id" id="F1F27692-99B4-AEE3-1160-156D724AC291">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:15:13 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="produkt_id" id="CCF12C78-5610-2868-71C9-62235F131517">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:15:24 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="mnozstvi" id="2C77EF62-4226-87F4-EE8C-2B1941898CD5">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:15:41 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="datum_aktualizace" id="3108A0AB-750C-1FA4-FA32-B3BA33E93E8F">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:15:52 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="produkt_id1" id="13C9DC79-CCD5-A68A-91B5-8B2E4C74CBA5">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:20:51 UTC</createdTime>
+<generatorID>0191F66A-FB9D-E8F6-05DE-88BFEE90A44C</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<referedAttribute>BE8FD9AA-5E6C-9CAD-ABBE-009938D6F224</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8096EF0F-7ADB-AF3B-0C48-A23F2107FBB4" name="Key_1">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-19 10:16:06 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>F1F27692-99B4-AEE3-1160-156D724AC291</newElementsIDs>
+<usedAttributes>
+<attributeRef>F1F27692-99B4-AEE3-1160-156D724AC291</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

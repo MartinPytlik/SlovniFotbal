@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E83A573C-9583-2BD0-F6D4-CA0601DC3BC2" containerWithKeyObject="E337BDF4-D3E9-8B70-0200-5185369FF39E" localFKIndex="CC7F49AC-751F-BDB5-DE2F-58F62257BC91" name="Polozka_Objednavky_Objednavka_FK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>6DDC6BC2-3DCC-4C5F-9029-58B984D7B299</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<referredTableLongName>Objednavka</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BA78F398-C4A4-E334-DB6C-6C5F57AB4073</referredTableID>
+<keyObject>225628F5-8A46-8D8D-FDC0-AAD07AD83CF9</keyObject>
+<referredKeyID>225628F5-8A46-8D8D-FDC0-AAD07AD83CF9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>objednavka_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

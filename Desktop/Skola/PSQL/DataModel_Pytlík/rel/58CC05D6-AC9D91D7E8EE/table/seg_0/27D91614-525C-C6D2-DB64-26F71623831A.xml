@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="27D91614-525C-C6D2-DB64-26F71623831A" name="Platba">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>881521C5-AAAA-4CCA-5BB0-E3425483B77D</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="platba_id" id="0552BEA6-A55A-DE8E-5451-4696B2BF9C67">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>AB23621D-0F9B-EE54-470B-7A533AB6891D</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="objednavka_id" id="877B91C3-81BD-8F4D-D85B-4B24109A90EC">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>157D8882-5C08-0350-AD1A-759D59927516</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="castka" id="599754ED-CB6C-F163-2191-C9AA3496E046">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>C8EBB5FE-DDB1-CD83-B572-17471362FF70</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metoda_platby" id="08CB7BC4-EFD8-AC70-67D2-7B001B654B6A">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>E8D57152-55EA-C360-60A8-F1BAD288F72B</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_platby" id="0D6ED0AA-6045-BA2C-AA1F-5902945E1735">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>BB736120-DE9B-F23C-D6F0-4610B37DAEFA</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stav_platby" id="874EC040-24A6-86E3-C4E7-8DAF764FE7DD">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>61572ED2-60EE-2E2C-24AE-68B66AB489CE</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Objednavka_objednavka_id" id="1C3BE6AB-B2BA-EBC8-ABAA-6345B280A53E">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>701A0A5E-0DEB-1C56-9FCE-A1C68C9B595B</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="488DE47F-9595-82FF-DB09-2D7155CE2CEE" referredColumn="1126290D-E3B2-F0F2-295D-40A91B996E98"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="29F4F670-444B-2B95-2E1A-303B269FECA2" name="Platba_PK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>F6F76325-D54B-84A8-9594-ECC518989D5D</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0552BEA6-A55A-DE8E-5451-4696B2BF9C67"/>
+<colUsage columnID="1C3BE6AB-B2BA-EBC8-ABAA-6345B280A53E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0D498841-13CE-A081-981B-D79849CC9D08" name="Platba_Objednavka_FK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>050FCCFC-C052-58AF-8FAA-D119AC757EAE</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1C3BE6AB-B2BA-EBC8-ABAA-6345B280A53E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

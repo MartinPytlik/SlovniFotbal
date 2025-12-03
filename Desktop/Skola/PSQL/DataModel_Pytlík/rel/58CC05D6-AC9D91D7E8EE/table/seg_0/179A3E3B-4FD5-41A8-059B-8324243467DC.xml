@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="179A3E3B-4FD5-41A8-059B-8324243467DC" name="Produkt">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>5FD2DF66-FADA-B730-3EDC-18282D1C6F51</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="produkt_id" id="E4D8FC84-AF41-33B4-FBE4-D2E1A7D492DB">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>BE8FD9AA-5E6C-9CAD-ABBE-009938D6F224</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nazev" id="4D135557-3961-E78E-831B-24B53053D24A">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>940F615B-C62A-398D-41B8-17AE52DF08A0</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="popis" id="C4A86E2A-D462-77FE-3CC5-9CCCF9A0E5F3">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>4A29FA5A-4C05-8574-0371-54ECFC7CC6A5</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="kategorie_id" id="7C8F09D1-1759-4E74-53FA-618E85157487">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>4B9219AA-F165-FBBD-7899-D94842C3EC57</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="je_archvini" id="21243B71-9968-40B9-386D-3BBABCBBD24C">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>7C47D232-754B-E06E-4260-80401CDB860E</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kategorie_kategorie_id" id="08F1C387-DED7-8832-BA07-4AFC0B548174">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>A6F9B986-B2CD-6CA7-D03F-93A8E56DF937</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D80C65F9-506D-786A-DF25-3740C37B04D5" referredColumn="521E0DDA-1C56-8151-808A-865ADB3F63DF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AE6C4112-3C50-1335-88AF-C454DE89EA87" name="Produkt_PK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>F499C5B3-BCAF-40D7-DEED-81C3D01A9CAA</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E4D8FC84-AF41-33B4-FBE4-D2E1A7D492DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9611466-25C4-8518-FE1A-5FD44785FC6C" name="Produkt_Kategorie_FK">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:22:12 UTC</createdTime>
+<generatorID>98D4EE7C-C784-C1A2-A6FD-F64A4527BE21</generatorID>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08F1C387-DED7-8832-BA07-4AFC0B548174"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

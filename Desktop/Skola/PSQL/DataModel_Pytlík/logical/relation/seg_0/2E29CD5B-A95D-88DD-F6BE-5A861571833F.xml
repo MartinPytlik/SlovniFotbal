@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_3" directorySegmentName="seg_0" id="2E29CD5B-A95D-88DD-F6BE-5A861571833F">
+<createdBy>Martin Pytlík</createdBy>
+<createdTime>2025-11-20 07:15:29 UTC</createdTime>
+<ownerDesignName>DataModel_Pytlík</ownerDesignName>
+<engineerTo>
+<item key="58CC05D6-35F7-D5B2-7EE1-AC9D91D7E8EE" value="true"/>
+</engineerTo>
+<sourcePk>9CAC79A6-7165-AE30-260F-4D7DE6020935</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5EE85CDE-056E-33B1-ABCD-9E9F0CC4E340</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6D5B3A7F-6A98-AE3D-2AC7-2C55B8ABC91B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

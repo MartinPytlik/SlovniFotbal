@@ -1,0 +1,30 @@
+martin.zmitko@delta-skola.cz
+https://vzdelavani40.cz/portal-delta
+
+
+Naklonování repozitáře
+https://github.com/zmitko/zmitko-mistrovstvi_2025-4A.git
+https://github.com/zmitko/zmitko-mistrovstvi_2025-4B.git
+
+Android 6.0 Marshmallow (API Level 23)
+
+
+GIT REPOZITÁŘ
+
+sourcetree
+
+Branches (1 branche per student)
+- main
+    -- zmitko
+    -- student1
+    -- student2
+  
+Struktura souborů na disku (local git repo)
+- local git repo
+    -- cv01
+        -- 01
+        -- 02
+    -- cv02
+        -- 01
+        -- 02
+        -- ..

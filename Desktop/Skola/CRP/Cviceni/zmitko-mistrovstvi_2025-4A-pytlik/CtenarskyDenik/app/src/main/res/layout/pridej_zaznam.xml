@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Nadpis -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#000000">
+
+        <TextView
+            android:id="@+id/pridejTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Přidej záznam"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <!-- Autor -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Autor"
+            android:layout_weight="1" />
+
+        <EditText
+            android:id="@+id/autorET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="20"
+            android:inputType="text"/>
+    </TableRow>
+
+    <!-- Kniha -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kniha"
+            android:layout_weight="1" />
+
+        <EditText
+            android:id="@+id/knihaET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="20"
+            android:inputType="text"/>
+    </TableRow>
+
+    <!-- Datum -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Datum"
+            android:layout_weight="1" />
+
+        <EditText
+            android:id="@+id/datumET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="20"
+            android:inputType="date"/>
+    </TableRow>
+
+    <!-- Hodnoceni -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hodnocení"
+            android:layout_weight="1" />
+
+        <EditText
+            android:id="@+id/hodnotenieET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="20"
+            android:inputType="number"/>
+    </TableRow>
+
+    <!-- Tlačítko -->
+    <TableRow>
+        <Button
+            android:id="@+id/pridejButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ulož"
+            android:onClick="pridejZaznam"
+            android:layout_weight="1"/>
+    </TableRow>
+
+</TableLayout>
